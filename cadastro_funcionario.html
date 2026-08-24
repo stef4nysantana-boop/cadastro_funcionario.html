@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Funcionário</title>
+</head>
+
+<body>
+
+    <h1>Cadastro de Funcionário</h1>
+
+    <form action="#" method="post">
+
+        <table border="1">
+
+            <tr>
+                <th colspan="2">Dados do Funcionário</th>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="nome">Nome completo:</label>
+                </td>
+                <td>
+                    <input type="text"
+                           id="nome"
+                           name="nome"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="cpf">CPF:</label>
+                </td>
+                <td>
+                    <input type="text"
+                           id="cpf"
+                           name="cpf"
+                           minlength="11"
+                           maxlength="14"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="email">E-mail:</label>
+                </td>
+                <td>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="telefone">Telefone:</label>
+                </td>
+                <td>
+                    <input type="tel"
+                           id="telefone"
+                           name="telefone"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="nascimento">Data de nascimento:</label>
+                </td>
+                <td>
+                    <input type="date"
+                           id="nascimento"
+                           name="nascimento"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="cargo">Cargo:</label>
+                </td>
+                <td>
+                    <input type="text"
+                           id="cargo"
+                           name="cargo"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="salario">Salário:</label>
+                </td>
+                <td>
+                    <input type="number"
+                           id="salario"
+                           name="salario"
+                           min="1518"
+                           step="0.01"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="setor">Setor:</label>
+                </td>
+                <td>
+                    <select id="setor" name="setor" required>
+                        <option value="">Selecione...</option>
+                        <option value="rh">Recursos Humanos</option>
+                        <option value="ti">Tecnologia da Informação</option>
+                        <option value="financeiro">Financeiro</option>
+                        <option value="marketing">Marketing</option>
+                        <option value="vendas">Vendas</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Turno:</td>
+                <td>
+                    <input type="radio"
+                           id="manha"
+                           name="turno"
+                           value="manha"
+                           required>
+                    <label for="manha">Manhã</label>
+
+                    <input type="radio"
+                           id="tarde"
+                           name="turno"
+                           value="tarde">
+                    <label for="tarde">Tarde</label>
+
+                    <input type="radio"
+                           id="noite"
+                           name="turno"
+                           value="noite">
+                    <label for="noite">Noite</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="contrato">Tipo de contrato:</label>
+                </td>
+                <td>
+                    <select id="contrato"
+                            name="contrato"
+                            required>
+
+                        <option value="">Selecione...</option>
+                        <option value="clt">CLT</option>
+                        <option value="pj">PJ</option>
+                        <option value="estagio">Estágio</option>
+                        <option value="temporario">Temporário</option>
+
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Conhecimentos / tecnologias:</td>
+                <td>
+
+                    <input type="checkbox"
+                           id="html"
+                           name="tecnologias"
+                           value="html">
+                    <label for="html">HTML</label>
+
+                    <input type="checkbox"
+                           id="css"
+                           name="tecnologias"
+                           value="css">
+                    <label for="css">CSS</label>
+
+                    <input type="checkbox"
+                           id="javascript"
+                           name="tecnologias"
+                           value="javascript">
+                    <label for="javascript">JavaScript</label>
+
+                    <input type="checkbox"
+                           id="python"
+                           name="tecnologias"
+                           value="python">
+                    <label for="python">Python</label>
+
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="observacoes">Observações:</label>
+                </td>
+                <td>
+                    <textarea id="observacoes"
+                              name="observacoes"
+                              rows="5"
+                              cols="40"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="termos">Aceite dos termos:</label>
+                </td>
+                <td>
+
+                    <input type="checkbox"
+                           id="termos"
+                           name="termos"
+                           required>
+
+                    <label for="termos">
+                        Aceito os termos do cadastro
+                    </label>
+
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <button type="submit">Cadastrar</button>
+                    <button type="reset">Limpar</button>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>
